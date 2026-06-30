@@ -1,0 +1,14 @@
+{
+  "name": "serverless-demo",
+  "version": "1.0.0",
+  "description": "Demonstração de backend serverless com funções independentes",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0"
+  }
+}
